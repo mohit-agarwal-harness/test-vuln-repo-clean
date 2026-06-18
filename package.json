@@ -4,7 +4,7 @@
   "description": "Test repository with zero vulnerabilities - all dependencies at latest safe versions",
   "main": "index.js",
   "dependencies": {
-    "lodash": "4.17.21",
+    "lodash": "4.17.22",
     "axios": "1.7.9",
     "express": "4.21.2",
     "semver": "7.6.3",
